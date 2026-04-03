@@ -29,7 +29,7 @@ app.use('/api/v1/users', userRoutes);
 app.use('/api/v1/records', recordRoutes);
 app.use('/api/v1/dashboard', dashboardRoutes);
 
-app.all('*', (req, res, next) => {
+app.all('*splat', (req, res, next) => {
   next(new AppError(`Can't find ${req.originalUrl} on this server`, 404));
 });
 
