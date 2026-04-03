@@ -1,0 +1,2 @@
+src/middlewares/errorHandler.ts(25,25): error TS2339: Property 'errors' does not exist on type 'ZodError<unknown>'.
+src/utils/prisma.ts(1,10): error TS2305: Module '"@prisma/client"' has no exported member 'PrismaClient'.
