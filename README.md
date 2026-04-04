@@ -796,30 +796,6 @@ Indexes created on:
 
 ---
 
-## 📈 Future Enhancements
-
-### Short Term (1-2 weeks)
-- [ ] Dashboard analytics endpoints (category breakdown, trends)
-- [ ] Integration tests with Supertest
-- [ ] OpenAPI/Swagger documentation
-- [ ] Request/response logging
-
-### Medium Term (1-2 months)
-- [ ] Bulk operations (import CSV)
-- [ ] Advanced filtering (date ranges, amount ranges)
-- [ ] Export functionality (CSV, PDF)
-- [ ] Email notifications
-- [ ] Two-factor authentication
-
-### Long Term (3+ months)
-- [ ] Mobile app support
-- [ ] Multi-currency support
-- [ ] Budget forecasting
-- [ ] AI-powered categorization
-- [ ] Third-party integrations (bank feeds)
-- [ ] Audit logging system
-
----
 
 ## 📝 Requirements Fulfillment Summary
 
@@ -868,7 +844,7 @@ This project is provided as-is for educational and evaluation purposes.
 
 ## 👤 Author
 
-Backend developer internship submission - April 2026
+Backend developer internship submission - April 2026 by Satwik Mohanty
 
 ---
 
