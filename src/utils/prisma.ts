@@ -4,8 +4,6 @@ import { PrismaPg } from '@prisma/adapter-pg';
 
 const globalForPrisma = global as unknown as { prisma: PrismaClient };
 
-// We use process.env here directly since this is initialized early.
-// Remember to ensure dotenv/config is imported or running if needed
 const pool = new Pool({ connectionString: process.env.DATABASE_URL });
 const adapter = new PrismaPg(pool);
 
