@@ -1,4 +1,4 @@
-# 💰 Finance Dashboard Backend
+# 💰 Finance Data Processing and Access Control Backend
 
 A production-ready backend for a finance dashboard system with user role management, financial record tracking, and comprehensive access control.
 
